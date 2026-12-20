@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/TU_USUARIO">
+  <a href="https://github.com/dr1zzyy">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=7C3AED&center=true&vCenter=true&width=600&lines=Python+%7C+TypeScript+%7C+JavaScript;React+%2B+CSS+en+el+frontend;SQL+y+bases+de+datos;Actualmente+aprendiendo+Rust+%F0%9F%A6%80" alt="Typing SVG"/>
   </a>
 </p>
@@ -29,7 +29,7 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=TU_USUARIO&label=Visitas&color=7c3aed&style=for-the-badge" alt="Visitas al perfil"/>
   <a href="https://github.com/TU_USUARIO?tab=followers">
-    <img src="https://img.shields.io/github/followers/TU_USUARIO?label=Seguidores&style=for-the-badge&color=1e3a8a&logo=github" alt="Seguidores"/>
+    <img src="https://img.shields.io/github/followers/dr1zzyy?label=Seguidores&style=for-the-badge&color=1e3a8a&logo=github" alt="Seguidores"/>
   </a>
   <img src="https://img.shields.io/badge/Edad-18-0f172a?style=for-the-badge" alt="18 años"/>
 </p>
@@ -71,23 +71,17 @@ disponible: true
 ## 📫 Contacto
 
 <p align="center">
-  <a href="https://wa.me/521XXXXXXXXXX?text=Hola%20Roman%2C%20vi%20tu%20perfil%20de%20GitHub" target="_blank">
+  <a href="https://wa.me/6221740815?text=Hola%20Roman%2C%20vi%20tu%20perfil%20de%20GitHub" target="_blank">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
   </a>
-  <a href="https://discord.com/users/TU_ID_DISCORD" target="_blank">
+  <a href="https://discord.com/users/832366819489742848" target="_blank">
     <img src="https://img.shields.io/badge/Discord-TU_DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
   </a>
-  <a href="mailto:TU_CORREO" target="_blank">
+  <a href="mailto:romanmntl7@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"/>
   </a>
   <a href="https://www.linkedin.com/in/TU_LINKEDIN" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://www.instagram.com/TU_INSTAGRAM" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  <a href="https://x.com/TU_X" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
   </a>
   <a href="https://TU_PORTAFOLIO" target="_blank">
     <img src="https://img.shields.io/badge/Portafolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio"/>
