@@ -1,20 +1,3 @@
-<!--
-  ╔══════════════════════════════════════════════════════════════╗
-  ║  PLANTILLA README · Roman Montiel                            ║
-  ║  Reemplaza estos valores en todo el archivo (Ctrl+H):        ║
-  ║    TU_USUARIO      → tu usuario de GitHub                    ║
-  ║    521XXXXXXXXXX   → tu WhatsApp con código de país, sin +   ║
-  ║                      ni espacios (México: 52 + 10 dígitos)   ║
-  ║    TU_CORREO       → tu correo completo                      ║
-  ║    TU_ID_DISCORD   → tu ID numérico de Discord               ║
-  ║                      (Ajustes > Avanzado > Modo desarrollador║
-  ║                       > clic derecho en tu perfil > Copiar ID)║
-  ║    TU_DISCORD      → tu nombre de usuario de Discord         ║
-  ║    TU_LINKEDIN, TU_INSTAGRAM, TU_X, TU_PORTAFOLIO            ║
-  ║  Borra las secciones o botones que no uses.                  ║
-  ╚══════════════════════════════════════════════════════════════╝
--->
-
 <!-- ═══════════════ ENCABEZADO ═══════════════ -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:7c3aed&height=220&section=header&text=Roman%20Montiel&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Python%20%C2%B7%20TypeScript%20%C2%B7%20React&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Roman Montiel"/>
@@ -27,8 +10,8 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=TU_USUARIO&label=Visitas&color=7c3aed&style=for-the-badge" alt="Visitas al perfil"/>
-  <a href="https://github.com/TU_USUARIO?tab=followers">
+  <img src="https://komarev.com/ghpvc/?username=dr1zzyy&label=Visitas&color=7c3aed&style=for-the-badge" alt="Visitas al perfil"/>
+  <a href="https://github.com/dr1zzyy?tab=followers">
     <img src="https://img.shields.io/github/followers/dr1zzyy?label=Seguidores&style=for-the-badge&color=1e3a8a&logo=github" alt="Seguidores"/>
   </a>
   <img src="https://img.shields.io/badge/Edad-18-0f172a?style=for-the-badge" alt="18 años"/>
@@ -43,9 +26,11 @@
 <tr>
 <td width="60%" valign="top">
 
-<!-- ✏️ Escribe aquí tu presentación -->
+Soy **Roman Montiel**, estudiante de Ingeniería de Software en el ITSON y desarrollador full stack. Construyo herramientas y aplicaciones con **Python** en el backend y **TypeScript + React** en el frontend.
 
+Mi proyecto principal es **[bimo](https://github.com/dr1zzyy/bimo)**, una librería de Python sin dependencias para crear interfaces de terminal con paneles, menús y dashboards, publicada en PyPI (`pip install bimo`). También desarrollo sistemas web para negocios locales y videojuegos 2D con Pygame.
 
+Actualmente estoy aprendiendo **Rust** 🦀 y siempre estoy abierto a colaborar en proyectos interesantes.
 
 </td>
 <td width="40%" valign="top">
@@ -71,25 +56,16 @@ disponible: true
 ## 📫 Contacto
 
 <p align="center">
-  <a href="https://wa.me/6221740815?text=Hola%20Roman%2C%20vi%20tu%20perfil%20de%20GitHub" target="_blank">
+  <a href="https://wa.me/526221740815?text=Hola%20Roman%2C%20vi%20tu%20perfil%20de%20GitHub" target="_blank">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
   </a>
   <a href="https://discord.com/users/832366819489742848" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-TU_DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
   </a>
   <a href="mailto:romanmntl7@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"/>
   </a>
-  <a href="https://www.linkedin.com/in/TU_LINKEDIN" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://TU_PORTAFOLIO" target="_blank">
-    <img src="https://img.shields.io/badge/Portafolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio"/>
-  </a>
 </p>
-
-<!-- Si usas Outlook u otro correo, cambia "Gmail-D14836&logo=gmail" por
-     "Outlook-0078D4&logo=microsoftoutlook" o "Email-555555&logo=maildotru" -->
 
 ---
 
@@ -161,31 +137,30 @@ disponible: true
 <!-- ═══════════════ PROYECTOS ═══════════════ -->
 ## 🚀 Proyectos destacados
 
-<!-- Las tarjetas muestran estrellas y lenguaje de cada repo en automático.
-     Cambia NOMBRE_REPO_1..4 por los nombres de tus repositorios. -->
 <p align="center">
-  <a href="https://github.com/TU_USUARIO/NOMBRE_REPO_1">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=TU_USUARIO&repo=NOMBRE_REPO_1&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="Repo 1"/>
-  </a>
-  <a href="https://github.com/TU_USUARIO/NOMBRE_REPO_2">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=TU_USUARIO&repo=NOMBRE_REPO_2&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="Repo 2"/>
-  </a>
-  <a href="https://github.com/TU_USUARIO/NOMBRE_REPO_3">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=TU_USUARIO&repo=NOMBRE_REPO_3&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="Repo 3"/>
-  </a>
-  <a href="https://github.com/TU_USUARIO/NOMBRE_REPO_4">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=TU_USUARIO&repo=NOMBRE_REPO_4&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="Repo 4"/>
+  <a href="https://github.com/dr1zzyy/bimo">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=dr1zzyy&repo=bimo&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="bimo"/>
   </a>
 </p>
 
-<!-- Alternativa en tabla, si prefieres describir cada proyecto tú mismo -->
-<!--
-| Proyecto | Descripción | Stack | Enlaces |
-|----------|-------------|-------|---------|
-| **Nombre** | Breve descripción | ![](https://img.shields.io/badge/-React-20232A?logo=react&logoColor=61DAFB) ![](https://img.shields.io/badge/-TS-3178C6?logo=typescript&logoColor=white) | [Repo](#) · [Demo](#) |
-| **Nombre** | Breve descripción | ![](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) ![](https://img.shields.io/badge/-SQL-4479A1?logo=postgresql&logoColor=white) | [Repo](#) · [Demo](#) |
-| **Nombre** | Breve descripción | ![](https://img.shields.io/badge/-Rust-000000?logo=rust&logoColor=white) | [Repo](#) |
--->
+<p align="center">
+  📦 <b><a href="https://pypi.org/project/bimo/">bimo en PyPI</a></b> · <code>pip install bimo</code> · Librería de Python sin dependencias para interfaces de terminal: paneles con bordes, menús y dashboards a pantalla completa.
+</p>
+
+<p align="center">
+  <a href="https://github.com/dr1zzyy/proyecto_final_programacion">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=dr1zzyy&repo=proyecto_final_programacion&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="proyecto_final_programacion"/>
+  </a>
+  <a href="https://github.com/dr1zzyy/sistema_tienda_videojuegos">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=dr1zzyy&repo=sistema_tienda_videojuegos&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="sistema_tienda_videojuegos"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/dr1zzyy/reproductor_musica">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=dr1zzyy&repo=reproductor_musica&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="reproductor_musica"/>
+  </a>
+</p>
 
 ---
 
@@ -193,38 +168,36 @@ disponible: true
 ## 📈 Estadísticas de GitHub
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&include_all_commits=true&count_private=true&locale=es" alt="Estadísticas"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&langs_count=8&locale=es" alt="Lenguajes más usados"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=dr1zzyy&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&include_all_commits=true&count_private=true&locale=es" alt="Estadísticas"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dr1zzyy&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&langs_count=8&locale=es" alt="Lenguajes más usados"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=TU_USUARIO&theme=tokyonight&hide_border=true&background=0f172a&locale=es" alt="Racha de contribuciones"/>
+  <img src="https://streak-stats.demolab.com?user=dr1zzyy&theme=tokyonight&hide_border=true&background=0f172a&locale=es" alt="Racha de contribuciones"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TU_USUARIO&theme=tokyo-night&hide_border=true&bg_color=0f172a&color=7c3aed&line=7c3aed&point=ffffff&area=true" width="100%" alt="Gráfica de actividad"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dr1zzyy&theme=tokyo-night&hide_border=true&bg_color=0f172a&color=7c3aed&line=7c3aed&point=ffffff&area=true" width="100%" alt="Gráfica de actividad"/>
 </p>
 
 <details>
 <summary><b>🏆 Trofeos</b></summary>
 <br>
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=TU_USUARIO&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" alt="Trofeos"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=dr1zzyy&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" alt="Trofeos"/>
 </p>
 </details>
 
 ---
 
 <!-- ═══════════════ SERPIENTE DE CONTRIBUCIONES ═══════════════ -->
-<!-- Requiere el archivo .github/workflows/snake.yml en el repo TU_USUARIO/TU_USUARIO.
-     La primera vez ejecútalo a mano en la pestaña Actions. -->
 ## 🐍 Contribuciones
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TU_USUARIO/TU_USUARIO/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TU_USUARIO/TU_USUARIO/output/github-contribution-grid-snake.svg"/>
-    <img alt="Serpiente de contribuciones" src="https://raw.githubusercontent.com/TU_USUARIO/TU_USUARIO/output/github-contribution-grid-snake.svg"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dr1zzyy/dr1zzyy/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dr1zzyy/dr1zzyy/output/github-contribution-grid-snake.svg"/>
+    <img alt="Serpiente de contribuciones" src="https://raw.githubusercontent.com/dr1zzyy/dr1zzyy/output/github-contribution-grid-snake.svg"/>
   </picture>
 </p>
 
